@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>exercise 10</title>
+</head>
+<body>
+    <h2>This is a square function:</h2>
+    <input type="number" id="numberInput" placeholder="Enter a number" />
+    <button onclick="showSquare()">Enter</button>
+    <p id="output"></p>
+    <script>
+        function square(num) {
+            return num * num;
+        }
+
+        function showSquare() {
+            let num = document.getElementById("numberInput").value;
+            let result = square(num);
+            document.getElementById("output").textContent = `Square of ${num} is ${result}`;
+        }
+    </script>
+
+</body>
+</html>
